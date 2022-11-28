@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/fairy-taler/backend/wiki">Home</a></h1> 
+
 <h1>:wrench: 설계 </h1> 
    <ul>
     <li><a href="/"> :question: 이벤트 스토밍 </a></li>

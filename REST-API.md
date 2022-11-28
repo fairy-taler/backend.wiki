@@ -1,4 +1,4 @@
-<h3><a href="https://www.notion.so/hammang/d860ef7338564fa6a9c88aeb51398c0c?v=074fa33c237c4e5fb0b268cfb4452d4a">👉API 설계 노션 링크<a/></h3>
+<h3><a href="https://hammang.notion.site/d860ef7338564fa6a9c88aeb51398c0c?v=074fa33c237c4e5fb0b268cfb4452d4a">👉API 설계 노션 링크<a/></h3>
 
 ---
 API ID | tag | API명칭 | 설명 | router | method | URL | 담당자 | 권한 | 비고

@@ -6,7 +6,7 @@
     <li><a href="/"> :pencil: 도메인 규칙 </a></li>
     <li><a href="/"> :computer: 화면 설계  </a></li>
    </ul> 
-<h1>::book: 레퍼런스 </h1> 
+<h1>:book: 레퍼런스 </h1> 
    <ul>
     <li><a href="https://github.com/fairy-taler/backend/wiki/API"> :key: API </a></li>
    </ul> 

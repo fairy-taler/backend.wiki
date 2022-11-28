@@ -8,7 +8,7 @@
    </ul> 
 <h1>::book: 레퍼런스 </h1> 
    <ul>
-    <li><a href="/"> :key: API </a></li>
+    <li><a href="https://github.com/fairy-taler/backend/wiki/API"> :key: API </a></li>
    </ul> 
 <h1>:open_hands: 그룹 룰 </h1> 
    <ul>

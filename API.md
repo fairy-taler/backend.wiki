@@ -1,1 +1,8 @@
-https://clova.ai/ko/platform/
+### <a href="https://clova.ai/ko/platform/"> 🍀 네이버 클로바 API </a>
+
+**- 제공기능** <br>
+텍스트를 입력 값으로 넣으면 원하는 목소리 톤, 속도 등에 맞는 음성파일이 반환된다. 
+
+**- 사용 목적** <br>
+동화책 생성 시 더빙을 위해 선택적으로 TTS(TextToSpeech) 서비스를 이용할 수 있다. <br>
+이에 따라 해당 api를 호출하여 동화 생성에 도움을 줄 수 있다. 

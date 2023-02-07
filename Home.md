@@ -1,12 +1,10 @@
-
+<h1><a href="https://github.com/fairy-taler/backend/wiki">Home</a></h1> 
 <h1>:wrench: 설계 </h1> 
    <ul>
     <li><a href="https://github.com/fairy-taler/backend/wiki/이벤트 스토밍">:question: 이벤트 스토밍 </a></li>
-    <li><a href="https://github.com/fairy-taler/backend/wiki/클래스 다이어그램"> :page_with_curl: 클래스 다이어그램  </a></li>
-    <li><a <a href="https://github.com/fairy-taler/backend/wiki/도메인 규칙"> :pencil: 도메인 규칙 </a></li>
-    <li><a href="https://github.com/fairy-taler/backend/wiki/화면 설계"> :computer: 화면 설계  </a></li>
+    <li><a href="https://github.com/fairy-taler/backend/wiki/REST API"> :pencil: REST API  </a></li>
    </ul> 
-<h1>::book: 레퍼런스 </h1> 
+<h1>:book: 레퍼런스 </h1> 
    <ul>
     <li><a href="https://github.com/fairy-taler/backend/wiki/API"> :key: API </a></li>
    </ul> 
